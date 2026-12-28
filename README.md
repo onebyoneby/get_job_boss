@@ -2,8 +2,6 @@
 
 一个运行在本机的招聘网站自动化求职工具：用真实 Chrome 浏览器扫码登录，按配置自动检索岗位、过滤不合适的机会、批量打招呼、发送图片简历，并在本地管理页面中查看进度、日志、投递记录与数据分析。
 
-> 基于上游项目 [loks666/get_jobs](https://github.com/loks666/get_jobs) 修改而来，遵循 **PolyForm Noncommercial License 1.0.0**（仅限非商业用途，详见 [LICENSE](LICENSE)）。
-
 ## 功能概览
 
 - **Boss 直聘扫码登录**：点击“打开扫码登录”后弹出浏览器二维码页，扫码成功后自动更新登录状态并保存 Cookie，无需手工复制 Cookie。
