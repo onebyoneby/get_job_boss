@@ -1,0 +1,64 @@
+{
+  "boss_config": [
+    {
+      "debugger": 0,
+      "wait_time": 10,
+      "search_interval_seconds": 10,
+      "keywords": "[\"Java\",\"Python\",\"全栈开发\"]",
+      "city_code": "北京",
+      "industry": "[互联网,计算机软件]",
+      "job_type": "不限",
+      "experience": "[不限]",
+      "degree": "[不限]",
+      "salary": "[不限]",
+      "scale": "[不限]",
+      "stage": "[不限]",
+      "say_hi": "您好，我对该岗位很感兴趣，期待与您进一步沟通，谢谢！",
+      "expected_salary_min": 10,
+      "expected_salary_max": 30,
+      "enable_ai": 0,
+      "send_img_resume": 0,
+      "filter_dead_hr": 1,
+      "dead_status": "[\"2周内活跃\",\"本月活跃\",\"2月内活跃\"]",
+      "allow_repeat_chat": 0,
+      "repeat_chat_messages": null
+    }
+  ],
+  "liepin_config": [
+    {
+      "keywords": "[\"Java\",\"Python\"]",
+      "city": "北京",
+      "salary_code": "20$40",
+      "max_salary_k": 25,
+      "skip_master_degree": 1
+    }
+  ],
+  "job51_config": [
+    {
+      "keywords": "[\"Java\",\"Python\"]",
+      "job_area": "[\"北京\"]",
+      "salary": "[\"不限\"]",
+      "max_salary_k": 25,
+      "skip_master_degree": 1
+    }
+  ],
+  "zhilian_config": [
+    {
+      "keywords": "[\"Java\",\"Python\"]",
+      "city_code": "530",
+      "salary": "10000,20000"
+    }
+  ],
+  "ai": [
+    {
+      "introduce": "请在此填写你的技能、工作经历和求职方向，AI 会结合这些信息生成打招呼语。",
+      "prompt": "我目前在找工作,%s,我期望的岗位方向是【%s】,目前我需要投递的岗位名称是【%s】,这个岗位的要求是【%s】,如果这个岗位和我的期望与经历基本符合，注意是基本符合，那么请帮我写一个给HR打招呼的文本发给我，如果这个岗位和我的期望经历完全不相干，直接返回false给我，注意只要返回我需要的内容即可，不要有其他的语气助词，重点要突出我和岗位的匹配度以及我的优势，我自己写的招呼语是：【%s】,你可以参照我自己写的根据岗位情况进行适当调整"
+    }
+  ],
+  "boss_blacklist": [
+    {
+      "type": "recruiter",
+      "value": "猎头"
+    }
+  ]
+}

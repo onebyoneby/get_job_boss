@@ -1,0 +1,61 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+*.swp
+
+# Java / Gradle
+.gradle/
+build/
+target/
+*.log
+hs_err_pid*
+*.hprof
+
+# Local database & runtime data (contain personal account data; never commit)
+/db/*
+!/db/getjobs.db.template
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+cookies/
+cookie.json
+browser-data/
+.playwright/
+ms-playwright/
+playwright-*
+/data/boss/resume/
+/src/main/resources/resume*
+*.pem
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Frontend
+front/node_modules/
+front/.next/
+front/out/
+front/.turbopack/
+front/coverage/
+front/tsconfig.tsbuildinfo
+front/next-env.d.ts
+*.tsbuildinfo
+
+# Build output copied into backend resources
+src/main/resources/dist/
+src/main/resources/dist.*/
+dist/
+dist.zip
+
+# Logs / temporary files
+server.log
+boot*.log
+.tmp*
+*.bak
+*.bak-*
