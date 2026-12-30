@@ -1,6 +1,8 @@
 # Get Jobs（工作无忧）
 
 一个运行在本机的招聘网站自动化求职工具：用真实 Chrome 浏览器扫码登录，按配置自动检索岗位、过滤不合适的机会、批量打招呼、发送图片简历，并在本地管理页面中查看进度、日志、投递记录与数据分析。
+![Uploading image.png…]()
+
 <img width="2468" height="1246" alt="image" src="https://github.com/user-attachments/assets/6e264fc4-d842-4a08-8b06-93589f6076ed" />
 
 ## 功能概览
